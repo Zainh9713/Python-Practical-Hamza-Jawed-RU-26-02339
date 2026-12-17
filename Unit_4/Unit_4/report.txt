@@ -1,0 +1,6 @@
+--- Server Log Analysis Report ---
+Total Lines: 20
+Total Words: 128
+Total Characters: 1060
+Severity Counts: {'INFO': 12, 'WARNING': 4, 'ERROR': 4}
+Top 5 Frequent Words: [('2026-12-10', 20), ('INFO', 12), ('connection', 8), ('10:00:01', 4), ('Server', 4)]
